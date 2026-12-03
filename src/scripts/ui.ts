@@ -185,3 +185,20 @@ function rubberband(overshoot: number, dimension: number, constant = 0.55) {
 // iOS Safari only applies :active on touch when the page listens for touchstart.
 // Without this, the scale(0.97) press feedback never shows on iPhones.
 document.addEventListener("touchstart", () => {}, { passive: true });
+
+// ---- Muted looping videos: play only while on screen ----------------------------------------
+// preload="none" keeps them off the network until they scroll into view. With reduced motion
+// they stay on their poster and show controls, so playing is the visitor's choice.
+document.querySelectorAll<HTMLVideoElement>("video[data-autoplay]").forEach((video) => {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    video.controls = true;
+    return;
+  }
+  new IntersectionObserver(
+    ([entry]) => {
+      if (entry.isIntersecting) video.play().catch(() => (video.controls = true));
+      else video.pause();
+    },
+    { threshold: 0.25 },
+  ).observe(video);
+});

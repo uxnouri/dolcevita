@@ -21,8 +21,9 @@ const SEGMENTS: Record<string, Record<Lang, string>> = {
   about: { fr: "a-propos", en: "about", ar: "about" },
   services: { fr: "services", en: "services", ar: "services" },
   contact: { fr: "contact", en: "contact", ar: "contact" },
+  pro: { fr: "professionnels", en: "hospitality", ar: "hospitality" },
 };
-export type RouteKey = "home" | "shop" | "category" | "product" | "blog" | "about" | "contact" | "services";
+export type RouteKey = "home" | "shop" | "category" | "product" | "blog" | "about" | "contact" | "services" | "pro";
 
 export function path(lang: Lang, route: RouteKey, slug?: string) {
   const parts = [lang === DEFAULT_LANG ? "" : lang, SEGMENTS[route][lang], slug].filter(Boolean);
@@ -119,7 +120,9 @@ const fr = {
   "shop.lead": "Tout notre mobilier, de la pièce maîtresse au petit détail qui change tout.",
   "shop.categoryMeta": "{category} à Marrakech : découvrez la sélection Dolce Vita Design. Fabrication sur mesure, prix sur demande et conseil par WhatsApp ou au showroom.",
   "shop.categoryTitle": "{category} à Marrakech",
-  "services.metaTitle": "Aménagement et décoration clé en main à Marrakech",
+  "services.metaTitle": "Mobilier sur mesure et aménagement clé en main à Marrakech",
+  "services.video3d": "Rendu 3D d’une cuisine en noyer et plan de travail en pierre, conçue par Dolce Vita Design",
+  "nav.pro": "Professionnels",
   "shop.categoryMetaEmpty": "{category} sur mesure à Marrakech : Dolce Vita Design les conçoit et les fabrique selon vos dimensions et vos envies. Demandez un devis sur WhatsApp.",
   "shop.all": "Tout",
   "shop.sort": "Trier",
@@ -260,7 +263,9 @@ const en: Record<UIKey, string> = {
   "shop.lead": "All of our furniture, from statement pieces to the small details that change everything.",
   "shop.categoryMeta": "{category} in Marrakech: browse the Dolce Vita Design collection. Made to measure, prices on request, advice on WhatsApp or in our showroom.",
   "shop.categoryTitle": "{category} in Marrakech",
-  "services.metaTitle": "Turnkey interior design in Marrakech",
+  "services.metaTitle": "Made-to-measure furniture and turnkey interior design in Marrakech",
+  "services.video3d": "3D render of a walnut kitchen with a stone worktop, designed by Dolce Vita Design",
+  "nav.pro": "Hospitality",
   "shop.categoryMetaEmpty": "Made-to-measure {category} in Marrakech: Dolce Vita Design designs and makes them to your size and taste. Ask for a quote on WhatsApp.",
   "shop.all": "All",
   "shop.sort": "Sort",
@@ -399,7 +404,9 @@ const ar: Record<UIKey, string> = {
   "shop.lead": "كل أثاثنا، من القطعة الأساسية إلى التفصيل الصغير الذي يصنع الفرق.",
   "shop.categoryMeta": "{category} في مراكش: اكتشف تشكيلة دولتشي فيتا ديزاين. صناعة حسب المقاس، السعر عند الطلب، ونصائح عبر واتساب أو في صالة العرض.",
   "shop.categoryTitle": "{category} في مراكش",
-  "services.metaTitle": "تصميم وتأثيث داخلي متكامل في مراكش",
+  "services.metaTitle": "أثاث حسب المقاس وتصميم داخلي متكامل في مراكش",
+  "services.video3d": "تصميم ثلاثي الأبعاد لمطبخ من خشب الجوز بسطح عمل حجري، من إنجاز دولتشي فيتا ديزاين",
+  "nav.pro": "للمهنيين",
   "shop.categoryMetaEmpty": "{category} حسب المقاس في مراكش: تصممها دولتشي فيتا ديزاين وتصنعها وفق مقاساتك وذوقك. اطلب عرض سعر عبر واتساب.",
   "shop.all": "الكل",
   "shop.sort": "ترتيب",

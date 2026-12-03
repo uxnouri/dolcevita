@@ -7,6 +7,8 @@ import { path, useT } from "../i18n";
 import { categories, colorLabel, productName, productsIn } from "./catalog";
 import { DESCRIPTIONS } from "./descriptions";
 import { SERVICES } from "./services";
+import { PRO } from "./pro";
+import { plainText } from "./articles/links";
 import { SITE } from "./site";
 import { ARTICLES } from "./articles";
 
@@ -20,7 +22,7 @@ function header() {
   return [
     `# ${SITE.name}`,
     "",
-    `> Furniture store and interior design studio in Marrakech, Morocco. Made-to-measure sofas, beds, armchairs, chairs, coffee tables, mirrors and poufs, and a turnkey service: 3D design, space planning, furnishing and interior decoration. Slogan: “Donnez vie à votre imaginaire” (${en("hero.title").replace(/\.$/, "")}).`,
+    `> Custom furniture maker, furniture store and interior design studio in Marrakech, Morocco. Made-to-measure sofas, beds, armchairs, chairs, coffee tables, mirrors and poufs for homes and for hotels, riads and restaurants, and a turnkey service: 3D design, space planning, furnishing and interior decoration. Slogan: “Donnez vie à votre imaginaire” (${en("hero.title").replace(/\.$/, "")}).`,
     "",
     "## Key facts",
     "",
@@ -47,7 +49,8 @@ function pages() {
     "",
     row("Home", "home"),
     row("Shop (all products)", "shop"),
-    row("Turnkey services", "services"),
+    row("Turnkey services and made-to-measure furniture", "services"),
+    row("Furniture for hotels, riads and restaurants", "pro"),
     row("About", "about"),
     row("Contact", "contact"),
   ];
@@ -63,6 +66,23 @@ function services() {
     ...en.services.map((s) => `- **${s.title}**: ${s.text}`),
     "",
     `How it works: ${en.process.map((p, i) => `${i + 1}. ${p.title}`).join(", ")}.`,
+    "",
+    `### ${en.madeToMeasure.title}`,
+    "",
+    en.madeToMeasure.text,
+    "",
+    ...en.madeToMeasure.options.map((o) => `- **${o.title}**: ${o.text}`),
+    "",
+    ...en.madeToMeasure.faq.map(([q, a]) => `- **${q}** ${plainText(a)}`),
+    "",
+    `### ${PRO.en.title}`,
+    "",
+    `${PRO.en.lead} Details: ${link("en", "pro")} (FR: ${link("fr", "pro")})`,
+    "",
+    ...PRO.en.audiences.map((a) => `- **${a.title}**: ${a.text}`),
+    ...PRO.en.offer.map((o) => `- **${o.title}**: ${o.text}`),
+    "",
+    ...PRO.en.faq.map(([q, a]) => `- **${q}** ${plainText(a)}`),
   ];
 }
 

@@ -17,6 +17,9 @@ import GoogleMap from "../GoogleMap.astro";
 import { SERVICES } from "../../lib/services";
 import { posts } from "../../lib/blog";
 import { SITE } from "../../lib/site";
+import { getImage } from "astro:assets";
+import video3d from "../../assets/site/conception-3d-cuisine.mp4";
+import video3dPoster from "../../assets/site/conception-3d-cuisine-poster.jpg";
 
 interface Props {
   lang: Lang;
@@ -31,6 +34,8 @@ const bannersTop = [
   { img: "2025-04-modern-banner4.jpg", label: t("banner.seating"), href: path(lang, "category", "fauteuils") },
 ];
 const services = SERVICES[lang];
+// The 3D design card plays the same 10-second render as the services page (cropped to the card).
+const poster3d = await getImage({ src: video3dPoster, width: 478, format: "webp" });
 
 const promises = [
   { icon: Hammer, title: t("promise.craft.title"), text: t("promise.craft.text") },
@@ -133,7 +138,23 @@ const promises = [
       {
         services.services.map((s, i) => (
           <a href={`${path(lang, "services")}#${s.id}`} class="banner group">
-            <Photo src={siteImage(s.image)} alt="" widths={[480, 720, 960]} sizes="(min-width: 640px) 33vw, 100vw" class="banner-img aspect-[4/3] sm:aspect-[4/5]" />
+            {s.id === "conception-3d" ? (
+              <video
+                data-autoplay
+                src={video3d}
+                poster={poster3d.src}
+                width="478"
+                height="850"
+                muted
+                loop
+                playsinline
+                preload="none"
+                aria-label={t("services.video3d")}
+                class="banner-img block aspect-[4/3] h-auto bg-sand sm:aspect-[4/5]"
+              />
+            ) : (
+              <Photo src={siteImage(s.image)} alt="" widths={[480, 720, 960]} sizes="(min-width: 640px) 33vw, 100vw" class="banner-img aspect-[4/3] sm:aspect-[4/5]" />
+            )}
             <span class="banner-label">
               <span><span class="block text-sm font-bold text-white/70 tabular-nums">0{i + 1}</span>{s.title}</span>
               <span class="banner-cta">{t("home.more")}<ArrowUpRight size={16} class="flip-rtl" /></span>

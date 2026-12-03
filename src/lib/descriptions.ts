@@ -214,4 +214,60 @@ export const DESCRIPTIONS: Record<string, Record<Lang, string>> = {
     en: "Two nesting tables in black marble veined with white, with straight, clean lines. They slide into each other to save space and work as side tables or bedside tables.",
     ar: "طاولتان متداخلتان من الرخام الأسود بعروق بيضاء، بخطوط مستقيمة وبسيطة. تدخل إحداهما في الأخرى لتوفير المساحة، وتُستعملان كطاولة جانبية أو طاولة بجانب السرير.",
   },
+  // ---- Added December 2026
+  "chaise-boucle-pieds-pleins": {
+    fr: "Une chaise en bouclé au dossier rond qui se prolonge en accoudoirs, posée sur trois pieds pleins en bois. Une silhouette graphique pour la salle à manger ou le bureau. Disponible en beige et noyer ou en crème et noir.",
+    en: "A bouclé dining chair whose rounded back flows into the armrests, set on three solid slab legs. A graphic silhouette for the dining room or the study. Available in beige and walnut or cream and black.",
+    ar: "كرسي من البوكليه بظهر دائري يمتد ليشكّل مسندي الذراعين، يرتكز على ثلاث أرجل خشبية عريضة. تصميم لافت لغرفة الطعام أو المكتب. متوفر بالبيج والجوز أو بالكريمي والأسود.",
+  },
+  "fauteuil-rond-boucle": {
+    fr: "Un fauteuil à l’assise ronde et généreuse en bouclé, au dossier enveloppant qui s’enroule sur un côté, sur des pieds fuselés en bois. Parfait pour une chambre ou un coin lecture. Disponible en crème et noyer ou en blanc et noir.",
+    en: "An armchair with a generous round bouclé seat and a wraparound back that curls over one side, on tapered wooden legs. Perfect for a bedroom or a reading corner. Available in cream and walnut or white and black.",
+    ar: "كرسي بمقعد دائري واسع من البوكليه وظهر ملتف ينحني على أحد الجانبين، يرتكز على أرجل خشبية مستدقة. مثالي لغرفة النوم أو ركن القراءة. متوفر بالكريمي والجوز أو بالأبيض والأسود.",
+  },
+  "table-chevet-chene-poignees-noires": {
+    fr: "Une table de chevet à deux tiroirs en finition chêne, aux poignées noires fines et posée sur un socle en retrait. Simple, chaleureuse et pratique.",
+    en: "A two-drawer bedside table in an oak finish, with slim black handles and a recessed plinth. Simple, warm and practical.",
+    ar: "طاولة سرير بدرجين بلون البلوط، بمقابض سوداء رفيعة وقاعدة غائرة. بسيطة ودافئة وعملية.",
+  },
+  "table-chevet-chene-fonce": {
+    fr: "Une table de chevet à deux tiroirs en chêne foncé, sans poignées : une rainure entre les tiroirs permet de les ouvrir. Des lignes nettes pour une chambre épurée.",
+    en: "A two-drawer bedside table in dark oak, without handles: a groove between the drawers lets you open them. Clean lines for a minimal bedroom.",
+    ar: "طاولة سرير بدرجين بلون البلوط الداكن، بدون مقابض: شق بين الدرجين يتيح فتحهما. خطوط واضحة لغرفة نوم بسيطة.",
+  },
+  "table-chevet-noyer-laque-creme": {
+    fr: "Une table de chevet au cadre en noyer aux angles arrondis, avec deux tiroirs laqués crème et un plateau bordé d’un rebord. Un contraste doux et élégant.",
+    en: "A bedside table with a rounded walnut frame, two cream lacquered drawers and a top framed by a raised edge. A soft, elegant contrast.",
+    ar: "طاولة سرير بإطار من الجوز بزوايا مستديرة، مع درجين مطليين بالكريمي وسطح تحيط به حافة. تباين ناعم وأنيق.",
+  },
+  "table-chevet-noyer-pieds": {
+    fr: "Une table de chevet à deux tiroirs en finition noyer, sans poignées, posée sur de petits pieds carrés. Le veinage du bois fait tout son charme.",
+    en: "A two-drawer bedside table in a walnut finish, without handles, on small square feet. The wood grain is all its charm.",
+    ar: "طاولة سرير بدرجين بلون الجوز، بدون مقابض، ترتكز على أرجل مربعة صغيرة. عروق الخشب هي سرّ جمالها.",
+  },
+  "table-chevet-noyer-rebord": {
+    fr: "Une table de chevet en finition noyer, au plateau entouré d’un rebord qui retient livres et objets, avec deux tiroirs et un socle en retrait.",
+    en: "A bedside table in a walnut finish, with a raised edge around the top to keep books and objects in place, two drawers and a recessed plinth.",
+    ar: "طاولة سرير بلون الجوز، بسطح تحيط به حافة مرتفعة تحفظ الكتب والأغراض، مع درجين وقاعدة غائرة.",
+  },
+  "table-chevet-laquee-taupe": {
+    fr: "Une table de chevet laquée taupe, à deux tiroirs encadrés et posée sur un socle. Une teinte douce qui s’accorde aux tissus clairs et au bois.",
+    en: "A taupe lacquered bedside table with two framed drawers on a plinth. A soft shade that pairs with light fabrics and wood.",
+    ar: "طاولة سرير مطلية باللون الرمادي البني، بدرجين داخل إطار وقاعدة. لون هادئ يتناسق مع الأقمشة الفاتحة والخشب.",
+  },
+  "table-chevet-creme-poignees-noires": {
+    fr: "Une table de chevet crème à deux tiroirs, aux poignées noires arrondies. Compacte et lumineuse, elle s’adapte aux petites chambres.",
+    en: "A cream two-drawer bedside table with rounded black handles. Compact and bright, it suits small bedrooms.",
+    ar: "طاولة سرير كريمية بدرجين ومقابض سوداء مستديرة. صغيرة ومضيئة، تناسب غرف النوم الصغيرة.",
+  },
+  "table-chevet-suspendue": {
+    fr: "Une table de chevet suspendue à deux tiroirs, fixée au mur pour libérer le sol. Disponible en noyer et blanc ou en noir et chêne clair.",
+    en: "A wall-mounted floating bedside table with two drawers, leaving the floor clear. Available in walnut and white or black and light oak.",
+    ar: "طاولة سرير معلّقة على الحائط بدرجين، تترك الأرضية حرة. متوفرة بالجوز والأبيض أو بالأسود والبلوط الفاتح.",
+  },
+  "table-a-manger-ovale-cannelee": {
+    fr: "Une grande table à manger ovale posée sur deux piètements cannelés, pour huit convives. Plateau au choix : noyer, onyx vert, marbre calacatta, travertin ou marbre noir. Présentée avec des chaises en bouclé ou avec notre fauteuil scandinave.",
+    en: "A large oval dining table on two fluted bases, seating eight. Choice of top: walnut, green onyx, calacatta marble, travertine or black marble. Shown with bouclé chairs or with our Scandinavian armchair.",
+    ar: "طاولة طعام بيضاوية كبيرة ترتكز على قاعدتين مضلعتين، تتسع لثمانية أشخاص. السطح حسب اختيارك: جوز أو أونيكس أخضر أو رخام كالاكاتا أو ترافرتين أو رخام أسود. معروضة مع كراسي من البوكليه أو مع كرسينا الإسكندنافي.",
+  },
 };

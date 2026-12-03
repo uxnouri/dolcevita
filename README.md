@@ -43,6 +43,7 @@ French is the default language at the root; English lives under `/en/` and Arabi
 | Product | `/produit/<slug>/` | `/en/product/<slug>/` | `/ar/product/<slug>/` |
 | Journal | `/blog/` | `/en/blog/` | `/ar/blog/` |
 | Services | `/services/` | `/en/services/` | `/ar/services/` |
+| Professionals (hotels, riads, restaurants) | `/professionnels/` | `/en/hospitality/` | `/ar/hospitality/` |
 | About | `/a-propos/` | `/en/about/` | `/ar/about/` |
 | Contact | `/contact/` | `/en/contact/` | `/ar/contact/` |
 
@@ -58,6 +59,8 @@ When styling, use logical Tailwind classes (`ms-`/`me-`, `ps-`/`pe-`, `start-`/`
 | Product descriptions (FR + EN + AR, by product slug) | `src/lib/descriptions.ts` |
 | Category, colour and style names per language, home page featured products | `src/lib/catalog.ts` |
 | Search synonyms (French/Arabic words → English product names) | `src/lib/search.ts` |
+| Category intro, search description and FAQ (Canapés, Fauteuils, Tables basses) | `src/lib/category-content.ts` |
+| Professionals page (hotels, riads, restaurants: text, FAQ, pieces shown) | `src/lib/pro.ts` |
 | Journal articles (title, description, text, FAQ in FR + EN + AR; cover in `src/assets/blog/`) | `src/lib/articles/part-*.ts` (format: `src/lib/articles/types.ts`) |
 | Colours, fonts, motion curves | `src/styles/global.css` (`@theme`) |
 | Images | `src/assets/{products,site,blog,categories}/` |
@@ -66,7 +69,7 @@ When styling, use logical Tailwind classes (`ms-`/`me-`, `ps-`/`pe-`, `start-`/`
 
 The shop is organised in the client's 12 categories, in this order: Lits, Tables de chevet, Tables basses, Canapés, Rideaux, Poufs, Meubles TV, Commodes, Miroirs, Chaises, Fauteuils, Tables à manger (names in all three languages and icons: `src/lib/catalog.ts`, `src/components/CategoryIcon.astro`).
 
-The products are the client's own (40 products, 56 photos, November 2026). Each one in `src/data/products.json` has:
+The products are the client's own (51 products, 75 photos: 40 from November 2026, 11 added in December 2026 directly in `products.json`, not through the import script). Each one in `src/data/products.json` has:
 
 | Field | Meaning |
 | --- | --- |
@@ -78,9 +81,10 @@ The products are the client's own (40 products, 56 photos, November 2026). Each 
 | `colors` + `colorImages` | Colour variants: each colour (English key, translated in `src/lib/catalog.ts`) and the index of its photo. Shoppers pick a colour chip; it switches the photo and goes into the cart and WhatsApp message |
 
 - Each product's description (product page, Google snippet, schema.org) comes from `src/lib/descriptions.ts`, keyed by slug, so re-running the photo import never touches it. A product without an entry shows the generic text `product.descriptionText`. When you rename a product's slug, rename its key there too.
-- A category with no products yet (currently Rideaux, Meubles TV, Commodes, Tables à manger) shows a "made to order" panel with a WhatsApp button instead of an empty grid.
+- A category with no products yet (currently Rideaux, Meubles TV, Commodes) shows a "made to order" panel with a WhatsApp button instead of an empty grid.
 - The home page "Nouveautés" and "Nos coups de cœur" selections are lists of slugs in `src/lib/catalog.ts`.
-- The turnkey service page (Conception 3D, Aménagement, Ameublement & décoration d'intérieur) is written in `src/lib/services.ts`.
+- The turnkey service page (Conception 3D, Aménagement, Ameublement & décoration d'intérieur) is written in `src/lib/services.ts`, with its "Fabricant de mobilier sur mesure à Marrakech" section and FAQ (`madeToMeasure`). The 3D design section shows a 10-second render (`src/assets/site/conception-3d-cuisine.mp4`, muted, no sound track): it loads and plays only once on screen, and stays on its poster with controls for visitors who ask for reduced motion.
+- Every FAQ on the site (journal, services, professionals, category pages) is also published as schema.org `FAQPage`, so keep answers factual: no lead times, guarantees or client names the client hasn't confirmed.
 
 ### Adding photos
 
@@ -133,6 +137,6 @@ There's no payment backend. The cart is stored in the visitor's browser, and **"
 18 articles written for searches in Morocco and Marrakech (custom sofas, riads, villas, holiday rentals, travertine, 3D design, turnkey projects, climate, colours, mirrors, bouclé, care…), dated May–November 2026, each in French, English and Arabic with its own title, search description, FAQ (published as schema.org `FAQPage`) and a WhatsApp / showroom call to action.
 
 - Articles live in `src/lib/articles/part-1.ts` … `part-3.ts`; the format is documented in `src/lib/articles/types.ts`. To add one, add an object with a new French slug, a date and a cover photo in `src/assets/blog/`.
-- Inside text, link with `[label](category:canapes)`, `[label](product:slug)`, `[label](blog:slug)` or `[label](services|contact|shop|about)`: each language gets its own URL, and a link to something that doesn't exist stops the build.
+- Inside text, link with `[label](category:canapes)`, `[label](product:slug)`, `[label](blog:slug)` or `[label](services|contact|shop|about|pro)`: each language gets its own URL, and a link to something that doesn't exist stops the build.
 - A `products` block shows real product cards; keep product slugs in sync if a product is renamed.
 - The old theme articles were replaced; their addresses (WordPress root and `/blog/…` in all three languages) redirect to the new articles in `public/.htaccess`.

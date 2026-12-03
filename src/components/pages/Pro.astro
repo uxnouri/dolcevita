@@ -1,0 +1,187 @@
+---
+/** Furniture for hotels, riads and restaurants. Copy: src/lib/pro.ts. */
+import Hotel from "@lucide/astro/icons/hotel";
+import House from "@lucide/astro/icons/house";
+import UtensilsCrossed from "@lucide/astro/icons/utensils-crossed";
+import Layers from "@lucide/astro/icons/layers";
+import Box from "@lucide/astro/icons/box";
+import Palette from "@lucide/astro/icons/palette";
+import Handshake from "@lucide/astro/icons/handshake";
+import MessageCircle from "@lucide/astro/icons/message-circle";
+import ArrowRight from "@lucide/astro/icons/arrow-right";
+import Layout from "../../layouts/Layout.astro";
+import Breadcrumbs from "../Breadcrumbs.astro";
+import Photo from "../Photo.astro";
+import ProductCard from "../ProductCard.astro";
+import Faq from "../Faq.astro";
+import { alternates, path, useT, type Lang } from "../../i18n";
+import { getProduct, productImage, type Product } from "../../lib/catalog";
+import { faqSchema } from "../../lib/faq";
+import { PRO, PRO_PRODUCTS } from "../../lib/pro";
+import { SITE, SITE_IDS } from "../../lib/site";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+const copy = PRO[lang];
+const whatsapp = `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(copy.whatsappMessage)}`;
+const pieces = PRO_PRODUCTS.map(getProduct).filter((p): p is Product => !!p);
+const audienceIcons = { hotels: Hotel, riads: House, restaurants: UtensilsCrossed } as const;
+const offerIcons = [Layers, Box, Palette, Handshake];
+
+const pageUrl = new URL(path(lang, "pro"), Astro.site).href;
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${pageUrl}#service`,
+    name: copy.title,
+    serviceType: copy.title,
+    description: copy.metaDescription,
+    url: pageUrl,
+    provider: { "@id": SITE_IDS.store },
+    audience: copy.audiences.map((a) => ({ "@type": "BusinessAudience", audienceType: a.title })),
+    areaServed: [
+      { "@type": "City", name: "Marrakech" },
+      { "@type": "Country", name: "Morocco" },
+    ],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: copy.offerTitle,
+      itemListElement: copy.offer.map((o) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: o.title, description: o.text } })),
+    },
+  },
+  faqSchema(pageUrl, copy.faq),
+];
+---
+
+<Layout lang={lang} title={copy.metaTitle} description={copy.metaDescription} alternates={alternates("pro")} schema={schema}>
+  <div class="container-site pt-6 sm:pt-10">
+    <Breadcrumbs items={[{ label: t("nav.home"), href: path(lang, "home") }, { label: t("nav.pro") }]} lang={lang} />
+
+    <header class="mt-8 grid items-center gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
+      <div>
+        <p class="eyebrow">{copy.eyebrow}</p>
+        <h1 class="mt-3 text-4xl leading-[1.05] font-bold sm:text-6xl">{copy.title}</h1>
+        <p class="mt-5 max-w-2xl text-lg leading-relaxed text-muted">{copy.lead}</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href={whatsapp} target="_blank" rel="noopener" class="btn-primary"><MessageCircle size={18} />{copy.ctaWhatsapp}</a>
+          <a href={path(lang, "contact")} class="btn-ghost">{t("nav.contact")}</a>
+        </div>
+      </div>
+      <!-- The client's own pieces, as they appear in the shop -->
+      <ul class="grid grid-cols-2 gap-3 sm:gap-4" aria-hidden="true">
+        {
+          pieces.map((p, i) => (
+            <li class="aspect-square overflow-hidden rounded-2xl bg-sand sm:rounded-[1.75rem]">
+              <Photo
+                src={productImage(p.images[0])}
+                alt=""
+                widths={[240, 360, 520]}
+                sizes="(min-width: 1024px) 22vw, 46vw"
+                loading={i < 2 ? "eager" : "lazy"}
+                class="size-full object-contain p-[10%] mix-blend-multiply"
+              />
+            </li>
+          ))
+        }
+      </ul>
+    </header>
+
+    <!-- Hotels, riads, restaurants -->
+    <section class="mt-24 sm:mt-32" aria-labelledby="audiences-title">
+      <h2 id="audiences-title" class="text-3xl font-bold sm:text-4xl">{copy.audiencesTitle}</h2>
+      <ul class="mt-10 grid gap-4 md:grid-cols-3">
+        {
+          copy.audiences.map((a) => {
+            const Icon = audienceIcons[a.id];
+            return (
+              <li class="rounded-[1.75rem] bg-sand p-6 sm:p-8">
+                <span class="grid size-12 place-items-center rounded-full bg-brand text-white">
+                  <Icon size={22} stroke-width={1.75} />
+                </span>
+                <h3 class="mt-6 text-xl font-bold tracking-tight">{a.title}</h3>
+                <p class="mt-3 leading-relaxed text-muted">{a.text}</p>
+              </li>
+            );
+          })
+        }
+      </ul>
+    </section>
+
+    <!-- What we bring -->
+    <section class="mt-24 sm:mt-32" aria-labelledby="offer-title">
+      <h2 id="offer-title" class="text-3xl font-bold sm:text-4xl">{copy.offerTitle}</h2>
+      <ul class="mt-10 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          copy.offer.map((o, i) => {
+            const Icon = offerIcons[i];
+            return (
+              <li>
+                <span class="grid size-11 place-items-center rounded-full bg-brand/10 text-brand">
+                  <Icon size={20} stroke-width={1.75} />
+                </span>
+                <h3 class="mt-5 text-lg font-bold tracking-tight">{o.title}</h3>
+                <p class="mt-2 leading-relaxed text-muted">{o.text}</p>
+              </li>
+            );
+          })
+        }
+      </ul>
+    </section>
+
+    <!-- Pieces from the collection -->
+    <section class="mt-24 sm:mt-32" aria-labelledby="pieces-title">
+      <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <h2 id="pieces-title" class="text-3xl font-bold sm:text-4xl">{copy.productsTitle}</h2>
+          <p class="mt-3 max-w-xl text-lg text-muted">{copy.productsText}</p>
+        </div>
+        <a href={path(lang, "shop")} class="btn-ghost shrink-0">
+          {t("nav.shop")}
+          <ArrowRight size={18} class="flip-rtl" />
+        </a>
+      </div>
+      <div class="mt-8 grid grid-cols-2 gap-x-3 gap-y-10 sm:gap-x-5 lg:grid-cols-4">
+        {pieces.map((p) => <ProductCard product={p} lang={lang} sizes="(min-width: 1408px) 20rem, (min-width: 1024px) 24vw, 50vw" />)}
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="mt-24 rounded-[1.75rem] bg-sand px-6 py-12 sm:mt-32 sm:rounded-[2.25rem] sm:px-12 sm:py-16" aria-labelledby="process-title">
+      <h2 id="process-title" class="text-3xl font-bold sm:text-4xl">{copy.processTitle}</h2>
+      <ol class="mt-10 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          copy.process.map((step, i) => (
+            <li>
+              <span class="grid size-11 place-items-center rounded-full bg-white text-lg font-bold text-brand tabular-nums">{i + 1}</span>
+              <h3 class="mt-5 text-lg font-bold tracking-tight">{step.title}</h3>
+              <p class="mt-2 leading-relaxed text-muted">{step.text}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    <div class="mt-24 sm:mt-32">
+      <Faq title={copy.faqTitle} items={copy.faq} lang={lang} />
+    </div>
+
+    <!-- Call to action -->
+    <section class="mt-16 overflow-hidden rounded-[1.75rem] bg-brand-dark px-6 py-12 text-white sm:rounded-[2.25rem] sm:px-12 sm:py-16">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-bold sm:text-4xl">{copy.ctaTitle}</h2>
+        <p class="mt-4 text-lg leading-relaxed text-white/75">{copy.ctaText}</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href={whatsapp} target="_blank" rel="noopener" class="btn-light"><MessageCircle size={18} />{copy.ctaWhatsapp}</a>
+          <a href={path(lang, "services")} class="btn border border-white/30 text-white hover:bg-white/10">
+            {t("nav.services")}
+            <ArrowRight size={18} class="flip-rtl" />
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+</Layout>

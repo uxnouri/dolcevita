@@ -1032,5 +1032,307 @@
     "images": [
       "tables-gigognes-marbre-noir-1.webp"
     ]
+  },
+  {
+    "id": 41,
+    "slug": "chaise-boucle-pieds-pleins",
+    "name": {
+      "fr": "Chaise bouclé à pieds pleins",
+      "en": "Bouclé dining chair with slab legs",
+      "ar": "كرسي طعام بوكليه بأرجل عريضة"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "chaises"
+    ],
+    "colors": [
+      "Beige & walnut",
+      "Cream & black"
+    ],
+    "colorImages": [
+      0,
+      1
+    ],
+    "styles": [],
+    "images": [
+      "chaise-boucle-pieds-pleins-1.webp",
+      "chaise-boucle-pieds-pleins-2.webp"
+    ]
+  },
+  {
+    "id": 42,
+    "slug": "fauteuil-rond-boucle",
+    "name": {
+      "fr": "Fauteuil rond en bouclé",
+      "en": "Round bouclé armchair",
+      "ar": "كرسي دائري بوكليه"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "fauteuils"
+    ],
+    "colors": [
+      "Cream & walnut",
+      "White & black"
+    ],
+    "colorImages": [
+      0,
+      1
+    ],
+    "styles": [],
+    "images": [
+      "fauteuil-rond-boucle-1.webp",
+      "fauteuil-rond-boucle-2.webp"
+    ]
+  },
+  {
+    "id": 43,
+    "slug": "table-chevet-chene-poignees-noires",
+    "name": {
+      "fr": "Table de chevet chêne à poignées noires",
+      "en": "Oak bedside table with black handles",
+      "ar": "طاولة سرير بلون البلوط بمقابض سوداء"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "tables-de-chevet"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "table-chevet-chene-poignees-noires-1.webp"
+    ]
+  },
+  {
+    "id": 44,
+    "slug": "table-chevet-chene-fonce",
+    "name": {
+      "fr": "Table de chevet chêne foncé sans poignées",
+      "en": "Dark oak handleless bedside table",
+      "ar": "طاولة سرير بلون البلوط الداكن بدون مقابض"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "tables-de-chevet"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "table-chevet-chene-fonce-1.webp"
+    ]
+  },
+  {
+    "id": 45,
+    "slug": "table-chevet-noyer-laque-creme",
+    "name": {
+      "fr": "Table de chevet noyer et laque crème",
+      "en": "Walnut and cream lacquer bedside table",
+      "ar": "طاولة سرير بالجوز والطلاء الكريمي"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "tables-de-chevet"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "table-chevet-noyer-laque-creme-1.webp"
+    ]
+  },
+  {
+    "id": 46,
+    "slug": "table-chevet-noyer-pieds",
+    "name": {
+      "fr": "Table de chevet noyer sur pieds",
+      "en": "Walnut bedside table on feet",
+      "ar": "طاولة سرير بلون الجوز بأرجل"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "tables-de-chevet"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "table-chevet-noyer-pieds-1.webp"
+    ]
+  },
+  {
+    "id": 47,
+    "slug": "table-chevet-noyer-rebord",
+    "name": {
+      "fr": "Table de chevet noyer à rebord",
+      "en": "Walnut bedside table with raised edge",
+      "ar": "طاولة سرير بلون الجوز بحافة مرتفعة"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "tables-de-chevet"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "table-chevet-noyer-rebord-1.webp"
+    ]
+  },
+  {
+    "id": 48,
+    "slug": "table-chevet-laquee-taupe",
+    "name": {
+      "fr": "Table de chevet laquée taupe",
+      "en": "Taupe lacquered bedside table",
+      "ar": "طاولة سرير مطلية باللون الرمادي البني"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "tables-de-chevet"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "table-chevet-laquee-taupe-1.webp"
+    ]
+  },
+  {
+    "id": 49,
+    "slug": "table-chevet-creme-poignees-noires",
+    "name": {
+      "fr": "Table de chevet crème à poignées noires",
+      "en": "Cream bedside table with black handles",
+      "ar": "طاولة سرير كريمية بمقابض سوداء"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "tables-de-chevet"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "table-chevet-creme-poignees-noires-1.webp"
+    ]
+  },
+  {
+    "id": 50,
+    "slug": "table-chevet-suspendue",
+    "name": {
+      "fr": "Table de chevet suspendue",
+      "en": "Floating bedside table",
+      "ar": "طاولة سرير معلّقة"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "tables-de-chevet"
+    ],
+    "colors": [
+      "Walnut & white",
+      "Black & light oak"
+    ],
+    "colorImages": [
+      0,
+      1
+    ],
+    "styles": [],
+    "images": [
+      "table-chevet-suspendue-1.webp",
+      "table-chevet-suspendue-2.webp"
+    ]
+  },
+  {
+    "id": 51,
+    "slug": "table-a-manger-ovale-cannelee",
+    "name": {
+      "fr": "Table à manger ovale à pieds cannelés",
+      "en": "Oval dining table with fluted bases",
+      "ar": "طاولة طعام بيضاوية بقاعدتين مضلعتين"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "tables-a-manger"
+    ],
+    "colors": [
+      "Walnut",
+      "Green onyx",
+      "Calacatta marble",
+      "Travertine",
+      "Black marble"
+    ],
+    "colorImages": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "styles": [],
+    "images": [
+      "table-a-manger-ovale-cannelee-1.webp",
+      "table-a-manger-ovale-cannelee-2.webp",
+      "table-a-manger-ovale-cannelee-3.webp",
+      "table-a-manger-ovale-cannelee-4.webp",
+      "table-a-manger-ovale-cannelee-5.webp",
+      "table-a-manger-ovale-cannelee-6.webp"
+    ]
   }
 ]

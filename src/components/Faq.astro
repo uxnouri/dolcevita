@@ -1,0 +1,31 @@
+---
+/** Questions and answers, in the same style as the journal's FAQ. Pair with faqSchema() from lib/faq. */
+import RichText from "./RichText.astro";
+import type { Lang } from "../i18n";
+import type { FaqItem } from "../lib/faq";
+
+interface Props {
+  title: string;
+  items: FaqItem[];
+  lang: Lang;
+  /** Id of the heading, unique on the page. */
+  id?: string;
+}
+const { title, items, lang, id = "faq-title" } = Astro.props;
+---
+
+<section aria-labelledby={id}>
+  <h2 id={id} class="text-3xl font-bold sm:text-4xl">{title}</h2>
+  <dl class="mt-8 divide-y divide-ink/10 border-y border-ink/10">
+    {
+      items.map(([q, a]) => (
+        <div class="py-6">
+          <dt class="text-lg font-semibold text-ink">{q}</dt>
+          <dd class="mt-2 max-w-3xl text-[17px] leading-relaxed text-ink/75">
+            <RichText text={a} lang={lang} />
+          </dd>
+        </div>
+      ))
+    }
+  </dl>
+</section>
