@@ -270,4 +270,14 @@ export const DESCRIPTIONS: Record<string, Record<Lang, string>> = {
     en: "A large oval dining table on two fluted bases, seating eight. Choice of top: walnut, green onyx, calacatta marble, travertine or black marble. Shown with bouclé chairs or with our Scandinavian armchair.",
     ar: "طاولة طعام بيضاوية كبيرة ترتكز على قاعدتين مضلعتين، تتسع لثمانية أشخاص. السطح حسب اختيارك: جوز أو أونيكس أخضر أو رخام كالاكاتا أو ترافرتين أو رخام أسود. معروضة مع كراسي من البوكليه أو مع كرسينا الإسكندنافي.",
   },
+  "canape-bulles-capitonne": {
+    fr: "Un canapé tout en rondeurs, dont l’assise, le dossier et les accoudoirs sont capitonnés de bulles moelleuses. Habillé d’un tissu bouclé, il existe en beige, terracotta, vert et bleu ardoise.",
+    en: "A sofa made of curves, its seat, back and arms tufted into soft bubbles. Upholstered in bouclé fabric, it comes in beige, terracotta, green and slate blue.",
+    ar: "كنبة بخطوط دائرية بالكامل، مقعدها وظهرها وذراعاها منجدة على شكل فقاعات ناعمة. مكسوة بقماش البوكليه، ومتوفرة بالبيج والتيراكوتا والأخضر والأزرق الأردوازي.",
+  },
+  "canape-courbe-boudins": {
+    fr: "Un canapé courbé en tissu bouclé, à l’assise lisse et à la façade en boudins arrondis, livré avec ses coussins. Il existe en ivoire, crème, taupe, terracotta, vert et bleu marine.",
+    en: "A curved sofa in bouclé fabric, with a smooth seat and a front of rounded channels, shown with its cushions. It comes in ivory, cream, taupe, terracotta, green and navy.",
+    ar: "كنبة منحنية من قماش البوكليه، بمقعد أملس وواجهة بتنجيد عمودي مستدير، تُعرض مع وسائدها. متوفرة بالعاجي والكريمي والرمادي البني والتيراكوتا والأخضر والكحلي.",
+  },
 };

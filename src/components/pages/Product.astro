@@ -7,6 +7,10 @@ import Star from "@lucide/astro/icons/star";
 import Headset from "@lucide/astro/icons/headset";
 import Ruler from "@lucide/astro/icons/ruler";
 import Store from "@lucide/astro/icons/store";
+import ZoomIn from "@lucide/astro/icons/zoom-in";
+import X from "@lucide/astro/icons/x";
+import ChevronLeft from "@lucide/astro/icons/chevron-left";
+import ChevronRight from "@lucide/astro/icons/chevron-right";
 import Layout from "../../layouts/Layout.astro";
 import Breadcrumbs from "../Breadcrumbs.astro";
 import ProductCard from "../ProductCard.astro";
@@ -126,7 +130,13 @@ const crumbs = [
                   <CategoryIcon slug={main?.slug ?? "canapes"} size={96} />
                 </div>
               ) : images.map((img, i) => (
-                <div class="aspect-square w-full shrink-0">
+                <button
+                  type="button"
+                  data-lightbox-open={i}
+                  aria-haspopup="dialog"
+                  aria-label={`${t("product.zoom")} · ${photoAlt(i)}`}
+                  class="aspect-square w-full shrink-0 cursor-zoom-in"
+                >
                   <Photo
                     src={img}
                     alt={photoAlt(i)}
@@ -136,10 +146,17 @@ const crumbs = [
                     fetchpriority={i === 0 ? "high" : undefined}
                     class="size-full object-contain p-[6%] mix-blend-multiply"
                   />
-                </div>
+                </button>
               ))
             }
           </div>
+          {
+            images.length > 0 && (
+              <span class="pointer-events-none absolute end-4 top-4 grid size-10 place-items-center rounded-full bg-white/90 text-ink" aria-hidden="true">
+                <ZoomIn size={18} />
+              </span>
+            )
+          }
           <div class="absolute start-4 top-4 flex gap-1.5">
             {off > 0 && <span dir="ltr" class="rounded-full bg-brand px-3 py-1 text-sm font-bold text-white">−{off}%</span>}
             {!p.inStock && <span class="rounded-full bg-ink px-3 py-1 text-sm font-bold text-white">{t("product.soldOut")}</span>}
@@ -167,6 +184,59 @@ const crumbs = [
                 </button>
               ))}
             </div>
+          )
+        }
+
+        {
+          images.length > 0 && (
+            <dialog class="lightbox" aria-label={name} data-lightbox>
+              <div class="flex h-full flex-col">
+                <div class="flex items-center justify-between gap-4 px-4 py-3 sm:px-6">
+                  <span class="text-sm font-semibold tabular-nums" data-lightbox-counter>
+                    {images.length > 1 && `1 / ${images.length}`}
+                  </span>
+                  <button type="button" class="icon-btn" data-close aria-label={t("nav.close")}>
+                    <X size={24} />
+                  </button>
+                </div>
+                <div class="relative min-h-0 flex-1">
+                  <div class="rail size-full gap-0!" data-lightbox-rail style="scroll-padding-inline:0">
+                    {images.map((img, i) => (
+                      <div class="flex size-full shrink-0 items-center justify-center px-4 pb-6 sm:px-20 sm:pb-10" data-lightbox-slide>
+                        <Photo
+                          src={img}
+                          alt={photoAlt(i)}
+                          widths={[800, 1200, 1600]}
+                          sizes="100vw"
+                          loading="lazy"
+                          class="h-auto max-h-full w-auto max-w-full object-contain"
+                        />
+                      </div>
+                    ))}
+                  </div>
+                  {images.length > 1 && (
+                    <>
+                      <button
+                        type="button"
+                        data-lightbox-step="-1"
+                        aria-label={t("rail.prev")}
+                        class="icon-btn absolute start-4 top-1/2 hidden -translate-y-1/2 border border-ink/15 bg-white disabled:opacity-30 sm:grid"
+                      >
+                        <ChevronLeft size={22} class="flip-rtl" />
+                      </button>
+                      <button
+                        type="button"
+                        data-lightbox-step="1"
+                        aria-label={t("rail.next")}
+                        class="icon-btn absolute end-4 top-1/2 hidden -translate-y-1/2 border border-ink/15 bg-white disabled:opacity-30 sm:grid"
+                      >
+                        <ChevronRight size={22} class="flip-rtl" />
+                      </button>
+                    </>
+                  )}
+                </div>
+              </div>
+            </dialog>
           )
         }
       </div>
@@ -368,5 +438,48 @@ const crumbs = [
       },
       { passive: true },
     );
+
+    // Lightbox: a click on a photo opens it full screen at the same photo; on close, the gallery follows.
+    const box = gallery.querySelector<HTMLDialogElement>("[data-lightbox]");
+    if (!box) return;
+    const lrail = box.querySelector<HTMLElement>("[data-lightbox-rail]")!;
+    const lcounter = box.querySelector<HTMLElement>("[data-lightbox-counter]")!;
+    const steps = [...box.querySelectorAll<HTMLButtonElement>("[data-lightbox-step]")];
+    const count = lrail.children.length;
+    const index = (r: HTMLElement) => Math.round(Math.abs(r.scrollLeft) / r.clientWidth);
+    const show = (r: HTMLElement, i: number, smooth = false) =>
+      r.scrollTo({ left: i * r.clientWidth * dir, behavior: smooth ? "smooth" : "instant" });
+    // Remembered rather than measured on close: a closing dialog may already be hidden (0 px wide).
+    let current = 0;
+    const sync = () => {
+      if (!box.open) return;
+      current = index(lrail);
+      if (count > 1) lcounter.textContent = `${current + 1} / ${count}`;
+      steps.forEach((b) => {
+        const to = current + Number(b.dataset.lightboxStep);
+        b.disabled = to < 0 || to >= count;
+      });
+    };
+    const step = (by: number) => show(lrail, Math.min(count - 1, Math.max(0, current + by)), true);
+
+    gallery.querySelectorAll<HTMLButtonElement>("[data-lightbox-open]").forEach((btn) =>
+      btn.addEventListener("click", () => {
+        box.showModal();
+        show(lrail, Number(btn.dataset.lightboxOpen));
+        sync();
+      }),
+    );
+    steps.forEach((b) => b.addEventListener("click", () => step(Number(b.dataset.lightboxStep))));
+    box.addEventListener("keydown", (e) => {
+      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+      e.preventDefault();
+      step((e.key === "ArrowRight" ? 1 : -1) * dir); // in Arabic, the next photo is on the left
+    });
+    // A click beside the photo (on the empty slide) closes, like a backdrop.
+    lrail.addEventListener("click", (e) => {
+      if ((e.target as HTMLElement).hasAttribute("data-lightbox-slide")) box.close();
+    });
+    lrail.addEventListener("scroll", () => requestAnimationFrame(sync), { passive: true });
+    box.addEventListener("close", () => show(rail, current));
   });
 </script>

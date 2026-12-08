@@ -69,7 +69,7 @@ When styling, use logical Tailwind classes (`ms-`/`me-`, `ps-`/`pe-`, `start-`/`
 
 The shop is organised in the client's 12 categories, in this order: Lits, Tables de chevet, Tables basses, Canapés, Rideaux, Poufs, Meubles TV, Commodes, Miroirs, Chaises, Fauteuils, Tables à manger (names in all three languages and icons: `src/lib/catalog.ts`, `src/components/CategoryIcon.astro`).
 
-The products are the client's own (51 products, 75 photos: 40 from November 2026, 11 added in December 2026 directly in `products.json`, not through the import script). Each one in `src/data/products.json` has:
+The products are the client's own (53 products, 85 photos: 40 from November 2026, 13 added in December 2026 directly in `products.json`, not through the import script). Each one in `src/data/products.json` has:
 
 | Field | Meaning |
 | --- | --- |

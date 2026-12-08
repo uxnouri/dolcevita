@@ -283,7 +283,42 @@ dialog.modal[open] {
   }
 }
 
+/* Photo lightbox (product pages): full screen on white, so the white-backdrop photos blend in. */
+/* The page keeps its scrollbar gutter (scrollbar-gutter: stable); paint it white too so no strip shows. */
+html:has(dialog.lightbox[open]) {
+  background: white;
+}
+dialog.lightbox {
+  margin: 0;
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px)
+    env(safe-area-inset-left, 0px);
+  border: 0;
+  background: white;
+  color: inherit;
+  opacity: 0;
+  transform: scale(0.98);
+  transition: opacity 150ms ease, transform 150ms var(--ease-out), overlay 150ms allow-discrete,
+    display 150ms allow-discrete;
+}
+dialog.lightbox[open] {
+  opacity: 1;
+  transform: none;
+  transition-duration: 240ms;
+  @starting-style {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  dialog.lightbox,
+  dialog.lightbox[open] {
+    transform: none;
+  }
   dialog.sheet,
   dialog.sheet[open] {
     transform: none;

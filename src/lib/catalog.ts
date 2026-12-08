@@ -68,6 +68,7 @@ const COLOR_FR: Record<string, string> = {
   "Cream & walnut": "Crème et noyer", "Ivory bouclé": "Bouclé ivoire", "Beige velvet": "Velours beige",
   "Walnut & white": "Noyer et blanc", "Black & light oak": "Noir et chêne clair", Walnut: "Noyer",
   "Green onyx": "Onyx vert", "Calacatta marble": "Marbre calacatta", Travertine: "Travertin", "Black marble": "Marbre noir",
+  "Slate blue": "Bleu ardoise", Ivory: "Ivoire", Taupe: "Taupe",
 };
 const STYLE_FR: Record<string, string> = {
   Modern: "Moderne", Victorian: "Victorien", Classic: "Classique", Industrial: "Industriel",
@@ -81,6 +82,7 @@ const COLOR_AR: Record<string, string> = {
   "Cream & walnut": "كريمي وجوز", "Ivory bouclé": "بوكليه عاجي", "Beige velvet": "مخمل بيج",
   "Walnut & white": "جوز وأبيض", "Black & light oak": "أسود وبلوط فاتح", Walnut: "جوز",
   "Green onyx": "أونيكس أخضر", "Calacatta marble": "رخام كالاكاتا", Travertine: "ترافرتين", "Black marble": "رخام أسود",
+  "Slate blue": "أزرق أردوازي", Ivory: "عاجي", Taupe: "رمادي بني",
 };
 const STYLE_AR: Record<string, string> = {
   Modern: "عصري", Victorian: "فيكتوري", Classic: "كلاسيكي", Industrial: "صناعي", "Art Deco": "آرت ديكو",
@@ -115,7 +117,8 @@ export const getProduct = (slug: string) => products.find((p) => p.slug === slug
 const bySlugs = (slugs: string[]) => slugs.map(getProduct).filter((p): p is Product => !!p);
 
 export const latest = bySlugs([
-  "table-a-manger-ovale-cannelee", "chaise-boucle-pieds-pleins", "fauteuil-rond-boucle", "table-chevet-noyer-laque-creme",
+  "canape-bulles-capitonne", "canape-courbe-boudins", "table-a-manger-ovale-cannelee", "chaise-boucle-pieds-pleins",
+  "fauteuil-rond-boucle", "table-chevet-noyer-laque-creme",
   "canape-banana", "fauteuil-bulle", "lit-bulle-ivoire", "miroir-organique", "table-basse-ovale-travertin-cannele",
   "pouf-boucle-trois-niveaux", "canape-angle-boucle-terracotta", "fauteuil-lounge-boucle", "tables-gigognes-marbre-noir",
 ]);

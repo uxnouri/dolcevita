@@ -1334,5 +1334,85 @@
       "table-a-manger-ovale-cannelee-5.webp",
       "table-a-manger-ovale-cannelee-6.webp"
     ]
+  },
+  {
+    "id": 52,
+    "slug": "canape-bulles-capitonne",
+    "name": {
+      "fr": "Canapé capitonné à bulles",
+      "en": "Bubble-tufted sofa",
+      "ar": "كنبة منجدة بتصميم الفقاعات"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "canapes"
+    ],
+    "colors": [
+      "Beige",
+      "Terracotta",
+      "Green",
+      "Slate blue"
+    ],
+    "colorImages": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "styles": [],
+    "images": [
+      "canape-bulles-capitonne-1.webp",
+      "canape-bulles-capitonne-2.webp",
+      "canape-bulles-capitonne-3.webp",
+      "canape-bulles-capitonne-4.webp"
+    ]
+  },
+  {
+    "id": 53,
+    "slug": "canape-courbe-boudins",
+    "name": {
+      "fr": "Canapé courbé à boudins avec coussins",
+      "en": "Curved channel sofa with cushions",
+      "ar": "كنبة منحنية بتنجيد عمودي مع وسائد"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "canapes"
+    ],
+    "colors": [
+      "Ivory",
+      "Cream",
+      "Taupe",
+      "Terracotta",
+      "Green",
+      "Navy"
+    ],
+    "colorImages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "styles": [],
+    "images": [
+      "canape-courbe-boudins-1.webp",
+      "canape-courbe-boudins-2.webp",
+      "canape-courbe-boudins-3.webp",
+      "canape-courbe-boudins-4.webp",
+      "canape-courbe-boudins-5.webp",
+      "canape-courbe-boudins-6.webp"
+    ]
   }
 ]
