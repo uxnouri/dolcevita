@@ -1414,5 +1414,365 @@
       "canape-courbe-boudins-5.webp",
       "canape-courbe-boudins-6.webp"
     ]
+  },
+  {
+    "id": 54,
+    "slug": "lit-boudins-motif-graphique",
+    "name": {
+      "fr": "Lit à boudins motif graphique",
+      "en": "Channel-tufted bed with graphic pattern",
+      "ar": "سرير مبطن بنقشة خطوط هندسية"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "lits"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "lit-boudins-motif-graphique-1.webp"
+    ]
+  },
+  {
+    "id": 55,
+    "slug": "lit-boudins-boucle-beige",
+    "name": {
+      "fr": "Lit à boudins en bouclé beige",
+      "en": "Beige bouclé channel-tufted bed",
+      "ar": "سرير بوكليه بيج بتنجيد عمودي"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "lits"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "lit-boudins-boucle-beige-1.webp"
+    ]
+  },
+  {
+    "id": 56,
+    "slug": "lit-capitonne-taupe",
+    "name": {
+      "fr": "Lit capitonné taupe",
+      "en": "Taupe tufted bed",
+      "ar": "سرير مبطن باللون الرمادي البني"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "lits"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "lit-capitonne-taupe-1.webp"
+    ]
+  },
+  {
+    "id": 57,
+    "slug": "lit-capitonne-velours-beige",
+    "name": {
+      "fr": "Lit capitonné effet velours beige",
+      "en": "Beige velvet-look tufted bed",
+      "ar": "سرير مبطن بيج بمظهر مخملي"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "lits"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "lit-capitonne-velours-beige-1.webp"
+    ]
+  },
+  {
+    "id": 58,
+    "slug": "lit-tete-vague-beige",
+    "name": {
+      "fr": "Lit à tête de lit vague beige",
+      "en": "Beige bed with wave headboard",
+      "ar": "سرير بيج بلوح رأس متموج"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "lits"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "lit-tete-vague-beige-1.webp"
+    ]
+  },
+  {
+    "id": 59,
+    "slug": "fauteuil-sans-accoudoirs-tisse",
+    "name": {
+      "fr": "Fauteuil sans accoudoirs en tissu tissé",
+      "en": "Armless lounge chair in woven fabric",
+      "ar": "كرسي استرخاء بدون ذراعين بقماش منسوج"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "fauteuils"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "fauteuil-sans-accoudoirs-tisse-1.webp"
+    ]
+  },
+  {
+    "id": 60,
+    "slug": "fauteuil-bois-tissu-ecru",
+    "name": {
+      "fr": "Fauteuil bois et tissu écru",
+      "en": "Wood and ecru fabric armchair",
+      "ar": "كرسي بذراعين من الخشب وقماش عاجي"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "fauteuils"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "fauteuil-bois-tissu-ecru-1.webp"
+    ]
+  },
+  {
+    "id": 61,
+    "slug": "fauteuil-enveloppant-creme",
+    "name": {
+      "fr": "Fauteuil enveloppant crème et bois",
+      "en": "Cream wraparound armchair with wooden frame",
+      "ar": "كرسي كريمي محتضن بهيكل خشبي"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "fauteuils"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "fauteuil-enveloppant-creme-1.webp"
+    ]
+  },
+  {
+    "id": 62,
+    "slug": "fauteuil-tisse-anthracite",
+    "name": {
+      "fr": "Fauteuil tissé anthracite et bois",
+      "en": "Charcoal woven armchair with wooden arms",
+      "ar": "كرسي بقماش منسوج رمادي داكن وذراعين من الخشب"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "fauteuils"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "fauteuil-tisse-anthracite-1.webp"
+    ]
+  },
+  {
+    "id": 63,
+    "slug": "lits-jumeaux-tete-cannelee-beige",
+    "name": {
+      "fr": "Lits jumeaux à tête de lit cannelée beige",
+      "en": "Beige twin beds with shared channel headboard",
+      "ar": "سريران مفردان بلوح رأس مشترك مضلع بيج"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "lits"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "lits-jumeaux-tete-cannelee-beige-1.webp"
+    ]
+  },
+  {
+    "id": 64,
+    "slug": "lit-tete-arrondie-beige",
+    "name": {
+      "fr": "Lit à tête de lit arrondie beige",
+      "en": "Beige bed with rounded framed headboard",
+      "ar": "سرير بيج بلوح رأس مستدير الحواف"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "lits"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "lit-tete-arrondie-beige-1.webp"
+    ]
+  },
+  {
+    "id": 65,
+    "slug": "lit-bicolore-beige-anthracite",
+    "name": {
+      "fr": "Lit bicolore beige et anthracite",
+      "en": "Two-tone beige and charcoal bed",
+      "ar": "سرير بلونين بيج ورمادي داكن"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "lits"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "lit-bicolore-beige-anthracite-1.webp"
+    ]
+  },
+  {
+    "id": 66,
+    "slug": "lit-tissu-marron",
+    "name": {
+      "fr": "Lit en tissu marron",
+      "en": "Brown fabric bed",
+      "ar": "سرير من القماش البني"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "lits"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "lit-tissu-marron-1.webp"
+    ]
+  },
+  {
+    "id": 67,
+    "slug": "lit-simple-capitonne-boutons-marron",
+    "name": {
+      "fr": "Lit simple capitonné à boutons marron",
+      "en": "Brown button-tufted single bed",
+      "ar": "سرير مفرد بني منجد بالأزرار"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "lits"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "lit-simple-capitonne-boutons-marron-1.webp"
+    ]
+  },
+  {
+    "id": 68,
+    "slug": "lit-tete-panoramique-beige",
+    "name": {
+      "fr": "Lit à tête de lit panoramique beige",
+      "en": "Beige bed with extra-wide headboard",
+      "ar": "سرير بيج بلوح رأس عريض ممتد"
+    },
+    "sku": null,
+    "price": null,
+    "regularPrice": null,
+    "inStock": true,
+    "rating": 0,
+    "reviews": 0,
+    "categories": [
+      "lits"
+    ],
+    "colors": [],
+    "colorImages": [],
+    "styles": [],
+    "images": [
+      "lit-tete-panoramique-beige-1.webp"
+    ]
   }
 ]

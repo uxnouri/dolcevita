@@ -117,6 +117,7 @@ export const getProduct = (slug: string) => products.find((p) => p.slug === slug
 const bySlugs = (slugs: string[]) => slugs.map(getProduct).filter((p): p is Product => !!p);
 
 export const latest = bySlugs([
+  "lit-tete-panoramique-beige", "fauteuil-enveloppant-creme", "fauteuil-tisse-anthracite", "lit-boudins-motif-graphique", "lit-tete-vague-beige",
   "canape-bulles-capitonne", "canape-courbe-boudins", "table-a-manger-ovale-cannelee", "chaise-boucle-pieds-pleins",
   "fauteuil-rond-boucle", "table-chevet-noyer-laque-creme",
   "canape-banana", "fauteuil-bulle", "lit-bulle-ivoire", "miroir-organique", "table-basse-ovale-travertin-cannele",

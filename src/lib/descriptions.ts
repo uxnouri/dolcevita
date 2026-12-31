@@ -280,4 +280,79 @@ export const DESCRIPTIONS: Record<string, Record<Lang, string>> = {
     en: "A curved sofa in bouclé fabric, with a smooth seat and a front of rounded channels, shown with its cushions. It comes in ivory, cream, taupe, terracotta, green and navy.",
     ar: "كنبة منحنية من قماش البوكليه، بمقعد أملس وواجهة بتنجيد عمودي مستدير، تُعرض مع وسائدها. متوفرة بالعاجي والكريمي والرمادي البني والتيراكوتا والأخضر والكحلي.",
   },
+  "lit-boudins-motif-graphique": {
+    fr: "Un lit aux boudins généreux, habillé d’un tissu clair parcouru de fines lignes sombres. Son motif graphique en fait la pièce forte de la chambre.",
+    en: "A bed with generous padded channels, upholstered in a light fabric crossed by fine dark lines. Its graphic pattern makes it the centrepiece of the bedroom.",
+    ar: "سرير بتنجيد منتفخ وسخي، مكسو بقماش فاتح تتخلله خطوط داكنة رفيعة. نقشته الهندسية تجعله القطعة الأبرز في غرفة النوم.",
+  },
+  "lit-boudins-boucle-beige": {
+    fr: "Un lit en tissu bouclé beige, à la haute tête de lit en boudins verticaux repris sur tout le cadre. Présenté avec un sommier à lattes en bois.",
+    en: "A bed in beige bouclé fabric, with a tall headboard of vertical channels repeated all around the frame. Shown with a wooden slatted base.",
+    ar: "سرير من قماش البوكليه البيج، بلوح رأس عالٍ بتنجيد عمودي يتكرر على كامل الإطار. يظهر في الصورة مع قاعدة من الشرائح الخشبية.",
+  },
+  "lit-capitonne-taupe": {
+    fr: "Un lit taupe à la tête de lit capitonnée sur deux rangées de coussins arrondis, avec un cadre large et moelleux. Présenté avec un sommier à lattes en bois.",
+    en: "A taupe bed with a headboard tufted in two rows of rounded cushions and a wide, soft frame. Shown with a wooden slatted base.",
+    ar: "سرير باللون الرمادي البني، بلوح رأس منجد بصفين من الوسائد المستديرة وإطار عريض وناعم. يظهر في الصورة مع قاعدة من الشرائح الخشبية.",
+  },
+  "lit-capitonne-velours-beige": {
+    fr: "Un lit beige à l’aspect velouté, dont la tête de lit à deux rangées et le cadre sont capitonnés de formes rondes. Une présence douce et enveloppante.",
+    en: "A beige bed with a velvet look, its two-row headboard and frame tufted in rounded shapes. A soft, enveloping presence.",
+    ar: "سرير بيج بمظهر مخملي، لوح رأسه بصفين وإطاره منجدان بأشكال مستديرة. حضور ناعم ودافئ في غرفة النوم.",
+  },
+  "lit-tete-vague-beige": {
+    fr: "Un lit en tissu beige chiné, à la tête de lit lisse dessinée en vague et au cadre arrondi. Une ligne épurée pour une chambre apaisante. Présenté avec linge de lit et coussins.",
+    en: "A bed in mottled beige fabric, with a smooth wave-shaped headboard and a rounded frame. A clean line for a calm bedroom. Shown with bedding and cushions.",
+    ar: "سرير من القماش البيج، بلوح رأس أملس على شكل موجة وإطار مستدير. خطوط بسيطة لغرفة نوم هادئة. يظهر في الصورة مع المفارش والوسائد.",
+  },
+  "fauteuil-sans-accoudoirs-tisse": {
+    fr: "Un fauteuil bas sans accoudoirs, en tissu tissé brun chiné, posé sur un piètement en bois foncé en V inversé. Compact, il trouve sa place dans un salon ou un coin lecture.",
+    en: "A low armless chair in mottled brown woven fabric, on a dark wooden base shaped like an inverted V. Compact, it fits a living room or a reading corner.",
+    ar: "كرسي منخفض بدون ذراعين، من قماش منسوج بدرجات البني، يرتكز على قاعدة من الخشب الداكن على شكل V مقلوب. حجمه الصغير يناسب الصالون أو ركن القراءة.",
+  },
+  "fauteuil-bois-tissu-ecru": {
+    fr: "Un fauteuil à la structure en bois foncé apparente, avec de larges accoudoirs droits et des pieds en V inversé. L’assise et le dossier rembourrés sont habillés d’un tissu écru.",
+    en: "An armchair with an exposed dark wooden frame, wide straight arms and inverted V legs. The padded seat and back are upholstered in ecru fabric.",
+    ar: "كرسي بهيكل ظاهر من الخشب الداكن، بذراعين عريضتين مستقيمتين وأرجل على شكل V مقلوب. المقعد والظهر مبطنان بقماش عاجي.",
+  },
+  "fauteuil-enveloppant-creme": {
+    fr: "Un fauteuil tout en rondeurs, au dossier enveloppant et à l’assise généreuse en tissu crème texturé. Une structure en bois courbée souligne le dossier et se prolonge jusqu’aux pieds.",
+    en: "A rounded armchair with a wraparound back and a generous seat in textured cream fabric. A curved wooden frame follows the back and runs down into the legs.",
+    ar: "كرسي بخطوط دائرية، بظهر محتضن ومقعد واسع من القماش الكريمي البارز. هيكل خشبي منحنٍ يحيط بالظهر ويمتد حتى الأرجل.",
+  },
+  "fauteuil-tisse-anthracite": {
+    fr: "Un fauteuil au dossier arrondi et à l’assise épaisse, en tissu tissé anthracite. Ses accoudoirs en bois aux bords arrondis reposent sur des pieds en V inversé.",
+    en: "An armchair with a rounded back and a thick seat in charcoal woven fabric. Its wooden arms with rounded edges rest on inverted V legs.",
+    ar: "كرسي بظهر مستدير ومقعد سميك من قماش منسوج رمادي داكن. ذراعاه الخشبيتان بحواف مستديرة ترتكزان على أرجل على شكل V مقلوب.",
+  },
+  "lits-jumeaux-tete-cannelee-beige": {
+    fr: "Deux lits simples en tissu beige, réunis par une grande tête de lit commune à cannelures verticales. Une solution élégante pour une chambre d’amis, d’enfants ou d’hôtel.",
+    en: "Two single beds in beige fabric, joined by one large shared headboard with vertical channels. An elegant solution for a guest, children’s or hotel bedroom.",
+    ar: "سريران مفردان من القماش البيج، يجمعهما لوح رأس كبير مشترك بتضليع عمودي. حل أنيق لغرفة الضيوف أو الأطفال أو غرف الفنادق.",
+  },
+  "lit-tete-arrondie-beige": {
+    fr: "Un lit en tissu beige texturé, dont la tête de lit aux angles arrondis est encadrée d’un large boudin. Une forme simple et douce, posée sur de petits pieds noirs.",
+    en: "A bed in textured beige fabric, its round-cornered headboard framed by a wide padded border. A simple, soft shape on small black feet.",
+    ar: "سرير من القماش البيج البارز، بلوح رأس بزوايا مستديرة يحيط به إطار مبطن عريض. شكل بسيط وناعم يرتكز على أرجل سوداء صغيرة.",
+  },
+  "lit-bicolore-beige-anthracite": {
+    fr: "Un lit en tissu beige à la tête de lit bicolore : deux panneaux rembourrés beiges posés sur un fond anthracite. Un contraste net pour une chambre contemporaine.",
+    en: "A beige fabric bed with a two-tone headboard: two padded beige panels set against a charcoal back. A crisp contrast for a contemporary bedroom.",
+    ar: "سرير من القماش البيج بلوح رأس بلونين: لوحان مبطنان باللون البيج على خلفية رمادية داكنة. تباين واضح لغرفة نوم عصرية.",
+  },
+  "lit-tissu-marron": {
+    fr: "Un lit en tissu marron, à la tête de lit rembourrée divisée par une couture horizontale. Des lignes basses et une teinte chaude pour une chambre chaleureuse.",
+    en: "A brown fabric bed with a padded headboard divided by a horizontal seam. Low lines and a warm shade for a cosy bedroom.",
+    ar: "سرير من القماش البني، بلوح رأس مبطن تقسمه خياطة أفقية. خطوط منخفضة ولون دافئ لغرفة نوم مريحة.",
+  },
+  "lit-simple-capitonne-boutons-marron": {
+    fr: "Un lit simple en tissu marron, à la haute tête de lit capitonnée en losanges et ornée de boutons. Un style classique pour une chambre d’amis ou d’enfant.",
+    en: "A single bed in brown fabric, with a tall diamond-tufted headboard finished with buttons. A classic style for a guest or child’s bedroom.",
+    ar: "سرير مفرد من القماش البني، بلوح رأس عالٍ منجد على شكل معينات ومزين بالأزرار. أسلوب كلاسيكي لغرفة الضيوف أو الأطفال.",
+  },
+  "lit-tete-panoramique-beige": {
+    fr: "Un lit en tissu beige à la tête de lit panoramique, bien plus large que le couchage et bordée d’un boudin arrondi. Elle habille le mur et donne de l’ampleur à la chambre.",
+    en: "A beige fabric bed with an extra-wide headboard that extends well beyond the mattress, edged with a rounded padded border. It dresses the wall and makes the bedroom feel larger.",
+    ar: "سرير من القماش البيج بلوح رأس ممتد أعرض بكثير من المرتبة، يحيط به إطار مبطن مستدير. يزين الجدار ويمنح غرفة النوم رحابة.",
+  },
 };
